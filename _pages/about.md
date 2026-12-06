@@ -2,7 +2,7 @@
 layout: home
 permalink: /
 title: "關於我 About me"
-description: "Ming-Hung Wang (王銘宏), Associate Professor of Computer Science and Information Engineering at National Chung Cheng University, working on information security, computational social science, and AI safety."
+description: "王銘宏 Ming-Hung Wang，國立中正大學資訊工程學系副教授，研究資訊安全、計算社會科學與 AI 安全。Associate Professor of Computer Science and Information Engineering at National Chung Cheng University, Taiwan, working on information security, computational social science, and AI safety."
 redirect_from:
   - /about/
   - /about.html

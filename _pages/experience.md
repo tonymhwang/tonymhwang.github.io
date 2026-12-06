@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "經歷與服務 Experience and Service"
-description: "Education, academic appointments, and professional service of Ming-Hung Wang (王銘宏), National Chung Cheng University."
+description: "王銘宏（國立中正大學資訊工程學系）的學歷、經歷與學術服務。Education, academic appointments, and professional service of Ming-Hung Wang, National Chung Cheng University."
 permalink: /experience/
 redirect_from:
   - /cv/

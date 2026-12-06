@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "獲獎與榮譽 Honors & Awards"
-description: "Honors, teaching awards, and student advising awards of Ming-Hung Wang (王銘宏), National Chung Cheng University."
+description: "王銘宏（國立中正大學資訊工程學系）的獲獎、教學獎與指導學生競賽成績。Honors, teaching awards, and student advising awards of Ming-Hung Wang, National Chung Cheng University."
 permalink: /honors-awards/
 ---
 

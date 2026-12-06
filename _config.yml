@@ -1,6 +1,6 @@
 # Site settings
 title: "Ming-Hung Wang 王銘宏"
-description: "Associate Professor, Department of Computer Science and Information Engineering, National Chung Cheng University"
+description: "王銘宏 Ming-Hung Wang，國立中正大學資訊工程學系副教授。Associate Professor, Department of Computer Science and Information Engineering, National Chung Cheng University, Taiwan."
 url: https://tonymhwang.github.io
 baseurl: ""
 timezone: Asia/Taipei
@@ -12,6 +12,7 @@ author:
   name: "Ming-Hung Wang 王銘宏"
   email: "tonymhwang@gmail.com"
   googlescholar: "https://scholar.google.com.tw/citations?user=ZuP97eoAAAAJ"
+  orcid: "https://orcid.org/0000-0002-5680-4003"
 
 # Jekyll skips folders starting with "_" unless they are listed here
 include:
@@ -39,7 +40,7 @@ defaults:
       path: "_pages/publications.md"
     values:
       title: "論文著述 Publications"
-      description: "Selected journal articles, conference papers, and other writings by Ming-Hung Wang (王銘宏), National Chung Cheng University."
+      description: "王銘宏（國立中正大學資訊工程學系）的期刊論文、會議論文與專文。Selected journal articles, conference papers, and other writings by Ming-Hung Wang, National Chung Cheng University."
       lead: 'Selected works. Full list on <a href="https://scholar.google.com.tw/citations?user=ZuP97eoAAAAJ&hl=zh-TW">Google Scholar</a>; citation counts (10+) from Google Scholar as of December 2026.'
       permalink: /publications/
       pub_list: true

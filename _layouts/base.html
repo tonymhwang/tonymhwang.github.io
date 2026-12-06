@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% if page.url == "/" %}{% assign doc_title = site.title | append: " · 國立中正大學 National Chung Cheng University" %}{% else %}{% assign doc_title = page.title | append: " · " | append: site.title %}{% endif %}
+  {% if page.url == "/" %}{% assign doc_title = site.title | append: " · National Chung Cheng University 國立中正大學" %}{% else %}{% assign doc_title = page.title | append: " · " | append: site.title %}{% endif %}
   {% assign doc_desc = page.description | default: site.description %}
   <title>{{ doc_title }}</title>
   <meta name="description" content="{{ doc_desc }}">

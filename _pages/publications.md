@@ -9,6 +9,7 @@
 #
 # 小提醒：
 #   · 通訊作者在名字後加 \*
+#   · 分區只標 Q1，例如 (SCI Q1)；不是 Q1 就只寫 (SCI) 或 (SSCI)
 #   · 還沒有 DOI 就不寫 [DOI](...)
 #   · 編號、DOI 灰色小字、Ming-Hung Wang／王銘宏 的底線都會自動產生
 #   · 這兩行 --- 之間是說明，請保留，不會顯示在網站上
@@ -17,7 +18,7 @@
 
 ## Selected Journal Articles
 
-- **Efficient Content Reuse Detection Framework for Identifying Coordinated Behavior on Douyin.** Yu-Yao Tseng, Chang-Sheng Chang, Ming-Hung Wang\*. *IEEE Technology and Society Magazine, 2026. (Accepted, SCI Q2)*
+- **Efficient Content Reuse Detection Framework for Identifying Coordinated Behavior on Douyin.** Yu-Yao Tseng, Chang-Sheng Chang, Ming-Hung Wang\*. *IEEE Technology and Society Magazine, 2026. (Accepted, SCI)*
 - **Quantifying Perceived Toxicity in Multimodal Memes through Crowdsourced Paired Comparisons.** Ming-Hung Wang, Hsiu-Ling Chu, Jia-Ru Song, Wei-Bin Lee. *New Media & Society, 2026. (SSCI Q1, Rank: 15/228)* [DOI](https://doi.org/10.1177/14614448261502566)
 - **AlignDC: A Scalable and Reliable Ranking Algorithm for Noisy Crowdsourced Pairwise Comparisons.** Ming-Hung Wang, Han-Ping Wu, Yu-Yu Chang, Hsiu-Ling Chu, Wei-Bin Lee. *IEEE Transactions on Reliability, 2026, 75, 2319-2333. (SCI Q1)* [DOI](https://doi.org/10.1109/tr.2026.3705142)
 - **A Confidence-Aware Human-Machine Collaboration Framework for Harmful Meme Detection.** Xin-Yi Lin, Yu-Yao Tseng, Sih-Cin Huang, Ming-Hung Wang\*. *IEEE Transactions on Computational Social Systems, 2026, 13 (3), 3825-3836. (SCI Q1)* [DOI](https://doi.org/10.1109/tcss.2025.3649665)

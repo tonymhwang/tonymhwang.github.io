@@ -50,7 +50,6 @@
 - **Boosting Election Prediction Accuracy by Crowd Wisdom on Social Forums.** Ming-Hung Wang, Chin-Laung Lei. *IEEE CCNC 2016.* [DOI](https://doi.org/10.1109/ccnc.2016.7444805) [Cited by 21](https://scholar.google.com/scholar?cites=14053326928754986797)
 - **SDN Storage: A Stream-based Storage System over Software-defined Networks.** Ming-Hung Wang, Po-Wen Chi, Jing-Wei Guo, Chin-Laung Lei. *IEEE INFOCOM 2016 (poster).* [DOI](https://doi.org/10.1109/infcomw.2016.7562146) [Cited by 12](https://scholar.google.com/scholar?cites=649653779522671073)
 - **Modelling Polarity of Articles and Identifying Influential Authors through Social Movements.** Ming-Hung Wang, Chin-Laung Lei. *IEEE SMC 2015.* [DOI](https://doi.org/10.1109/smc.2015.293)
-- **Understanding Potential Microtask Workers for Paid Crowdsourcing.** Ming-Hung Wang, Kuan-Ta Chen, Shuo-Yang Wang, Chin-Laung Lei. *AAAI HCOMP 2013 (Works-in-Progress Track).* [DOI](https://doi.org/10.1609/hcomp.v1i1.13123)
 
 ## Other Writings
 

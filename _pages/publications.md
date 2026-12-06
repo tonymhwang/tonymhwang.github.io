@@ -31,7 +31,7 @@
 - **Positioning and Categorizing Mass Media Using Reaction Emojis on Facebook.** Ming-Hung Wang\*. *The Computer Journal, 2021, 64 (3), 451-461. (SCI)* [DOI](https://doi.org/10.1093/comjnl/bxaa167)
 - **The Evolution of Rumors on a Closed Social Networking Platform During COVID-19: Algorithm Development and Content Study.** Andrea W Wang, Jo-Yu Lan, Ming-Hung Wang, Chihhao Yu. *JMIR Medical Informatics, 2021, 9 (11), e30467. (SCI)* [DOI](https://doi.org/10.2196/30467)
 - **Estimating Ideological Scores of Facebook Pages: An Empirical Study in Taiwan.** Ming-Hung Wang, Alex Chuan-Hsien Chang, Kuan-Ta Chen, Chin-Laung Lei. *The Computer Journal, 2017, 60 (11), 1675-1686. (SCI)* [DOI](https://doi.org/10.1093/comjnl/bxx045)
-- **SDUDP: A Reliable UDP-based Transmission Protocol over SDN.** Ming-Hung Wang, Lung-Wen Chen, Po-Wen Chi, Chin-Laung Lei. *IEEE Access, 2017, 5, 5904-5916. (SCI Q1)* [DOI](https://doi.org/10.1109/access.2017.2693376) [Cited by 46](https://scholar.google.com/scholar?cites=12783852121727367466)
+- **SDUDP: A Reliable UDP-based Transmission Protocol over SDN.** Ming-Hung Wang, Lung-Wen Chen, Po-Wen Chi, Chin-Laung Lei. *IEEE Access, 2017, 5, 5904-5916. (SCI Q1)* [DOI](https://doi.org/10.1109/access.2017.2693376) [Cited by 47](https://scholar.google.com/scholar?cites=12783852121727367466)
 
 ## Selected Conference Proceedings
 
@@ -42,7 +42,7 @@
 - **Sockpuppets Detection Using Markov-Driven Graph Convolutional Networks with Ensemble Learning.** Chun-I Fan, Ming-Feng Tsai, Chun-Pin Hu, Ming-Hung Wang. *IEEE DSC 2024.* [DOI](https://doi.org/10.1109/dsc63325.2024.00018)
 - **DRM-SN: Detecting Reused Multimedia Content on Social Networks.** Wen-Hsiang Li, Yao-Cheng Lu, Wen-Kai Hsiao, Yu-Yao Tseng, Ming-Hung Wang. *IEEE MIPR 2024.* [DOI](https://doi.org/10.1109/mipr62202.2024.00033)
 - **Advancing Stance Detection of Political Fan Pages: A Multimodal Approach.** Kuan-Hung Kuo, Ming-Hung Wang, Hung-Yu Kao, Yu-Chen Dai. *The Web Conference 2024 (WWW 2024, short paper).* [DOI](https://doi.org/10.1145/3589335.3651467)
-- **Take Expert Advice Judiciously: Combining Groupwise Calibrated Model Probabilities with Expert Predictions.** Sumeet Gupta, Shweta Jain, Shashi Shekhar Jha, Pao-Ann Hsiung, Ming-Hung Wang. *ECAI 2023.* [DOI](https://doi.org/10.3233/faia230366) [Cited by 10](https://scholar.google.com/scholar?cites=16258739437660374316)
+- **Take Expert Advice Judiciously: Combining Groupwise Calibrated Model Probabilities with Expert Predictions.** Sumeet Gupta, Shweta Jain, Shashi Shekhar Jha, Pao-Ann Hsiung, Ming-Hung Wang. *ECAI 2023.* [DOI](https://doi.org/10.3233/faia230366) [Cited by 11](https://scholar.google.com/scholar?cites=16258739437660374316)
 - **POSTER: How Do Suspicious Accounts Participate in Online Political Discussions? A Preliminary Study in Taiwan.** Ming-Hung Wang, Yu-Chen Dai. *ACM ASIACCS 2020 (poster).* [DOI](https://doi.org/10.1145/3320269.3405433)
 - **Detecting Potential Cyber Armies of Election Campaigns Based on Behavioral Analysis.** Ming-Hung Wang, Nhut-Lam Nguyen, Chyi-Ren Dow. *Complex Networks 2018.* [DOI](https://doi.org/10.1007/978-3-030-05414-4_35)
 - **Infection Categorization Using Deep Autoencoder.** Ming-Hung Wang, Meng-Han Tsai, Wei-Chieh Yang, Chin-Laung Lei. *IEEE INFOCOM 2018 (poster).* [DOI](https://doi.org/10.1109/infcomw.2018.8406878)

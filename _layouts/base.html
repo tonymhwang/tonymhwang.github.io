@@ -61,7 +61,8 @@
   </header>
 
   <main id="main">
-    {{ content }}
+    {%- comment %} Links to other sites open in a new tab; the menu and mailto links stay as they are {% endcomment %}
+    {{ content | replace: ' href="http', ' target="_blank" rel="noopener" href="http' }}
   </main>
 
   <footer class="site-footer">

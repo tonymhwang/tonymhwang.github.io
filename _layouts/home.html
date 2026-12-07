@@ -16,7 +16,7 @@ layout: base
       <p>{{ p.title_en }}<br>{{ p.affiliation_en }}</p>
       <p class="id-zh">{{ p.title_zh }}</p>
       <p class="print-only">{{ site.author.email }} · {{ '/' | absolute_url }}</p>
-      <p class="home-links"><a href="mailto:{{ site.author.email }}">Email</a> · <a href="{{ site.author.googlescholar }}">Google Scholar</a>{% if page.cv %} · <a href="{{ page.cv | relative_url }}">CV (PDF)</a>{% endif %}</p>
+      <p class="home-links"><a href="mailto:{{ site.author.email }}">Email</a> · <a href="{{ site.author.googlescholar }}">Google Scholar</a>{% if page.cv %} · <a href="{{ page.cv | relative_url }}" target="_blank" rel="noopener">CV (PDF)</a>{% endif %}</p>
     </div>
 
     {% if page.interests %}
